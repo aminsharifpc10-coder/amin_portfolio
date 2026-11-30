@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amin Sharif — Video Editor & Visual Storyteller</title>
+  <meta name="description" content="Portfolio of Amin Sharif, video editor and visual storyteller. Short-form and long-form content edits." />
+  <meta property="og:title" content="Amin Sharif — Video Editor & Visual Storyteller" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2357171B'/><text x='50' y='72' font-size='64' text-anchor='middle' font-family='Impact,Arial' fill='%23FED7B8'>A</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <nav class="nav">
+      <a href="#home" class="logo">AMIN<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#work">Videos</a></li>
+        <li><a href="#content">Content</a></li>
+        <li><a href="#contact" class="pill">Hire me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-title">
+        <p class="hero-roles">
+          <span class="r-left">Video Editor</span>
+          <span class="r-amp">&amp;</span>
+          <span class="r-right">Visual Storyteller</span>
+        </p>
+        <h1 class="big" aria-label="Portfolio of Amin Sharif">
+          <span class="big-word" id="bigWord" aria-hidden="true">PORTFOLIO</span>
+        </h1>
+      </div>
+
+      <!-- YOUR PHOTO: cut-out with transparent background (assets/photo.png) -->
+      <div class="hero-person">
+        <div class="person-inner" id="person">
+          <img src="assets/photo.png" alt="Amin Sharif" />
+        </div>
+      </div>
+
+      <p class="hello">Hi, I am<br /><b>Amin Sharif</b></p>
+
+      <a href="#work" class="scroll-hint" aria-label="Scroll down"><i></i></a>
+    </section>
+
+    <!-- ============ VIDEOS ============ -->
+    <section class="section light" id="work">
+      <h2 class="title reveal">Videos</h2>
+      <p class="subtitle reveal">Reels · Shorts · Ads</p>
+
+      <!-- Put your vertical videos in the videos folder: video-1.mp4 … video-8.mp4 -->
+      <div class="grid grid-short">
+        <figure class="vcard tall reveal">
+          <video src="videos/video-1.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+          <div class="vcard-empty"><span class="play"></span></div>
+          <figcaption>Project title</figcaption>
+        </figure>
+        <figure class="vcard tall reveal">
+          <video src="videos/video-2.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+          <div class="vcard-empty"><span class="play"></span></div>
+          <figcaption>Project title</figcaption>
+        </figure>
+        <figure class="vcard tall reveal">
+          <video src="videos/video-3.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+          <div class="vcard-empty"><span class="play"></span></div>
+          <figcaption>Project title</figcaption>
+        </figure>
+        <figure class="vcard tall reveal">
+          <video src="videos/video-4.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+          <div class="vcard-empty"><span class="play"></span></div>
+          <figcaption>Project title</figcaption>
+        </figure>
+        <figure class="vcard tall reveal">
+          <video src="videos/video-5.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+          <div class="vcard-empty"><span class="play"></span></div>
+          <figcaption>Project title</figcaption>
+        </figure>
+        <figure class="vcard tall reveal">
+          <video src="videos/video-6.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+          <div class="vcard-empty"><span class="play"></span></div>
+          <figcaption>Project title</figcaption>
+        </figure>
+        <figure class="vcard tall reveal">
+          <video src="videos/video-7.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+          <div class="vcard-empty"><span class="play"></span></div>
+          <figcaption>Project title</figcaption>
+        </figure>
+        <figure class="vcard tall reveal">
+          <video src="videos/video-8.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+          <div class="vcard-empty"><span class="play"></span></div>
+          <figcaption>Project title</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ CONTENT CREATION (film strip you scroll sideways) ============ -->
+    <!-- Videos in videos/content: am1-wide, am2-wide, am3-wide (16:9, black bars removed) + amina, amina2, amina3 (9:16) -->
+    <section class="reel-section static" id="content">
+      <div class="reel-sticky">
+        <div class="reel-head">
+          <h2 class="title reveal">Content Creation</h2>
+          <p class="subtitle reveal">Concept · Shoot · Edit</p>
+        </div>
+
+        <div class="filmstrip" tabindex="0" aria-label="Content creation videos, scroll sideways">
+          <div class="film-track" id="filmTrack">
+          <figure class="vcard frame wide">
+            <video src="videos/content/am1-wide.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+            <div class="vcard-empty"><span class="play"></span></div>
+            <span class="vf" aria-hidden="true"></span>
+            <span class="rec" aria-hidden="true">REC</span>
+            <span class="tc" aria-hidden="true">00:00:00</span>
+            <span class="fnum" aria-hidden="true">CC — 01</span>
+          </figure>
+          <figure class="vcard frame tall">
+            <video src="videos/content/amina.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+            <div class="vcard-empty"><span class="play"></span></div>
+            <span class="vf" aria-hidden="true"></span>
+            <span class="rec" aria-hidden="true">REC</span>
+            <span class="tc" aria-hidden="true">00:00:00</span>
+            <span class="fnum" aria-hidden="true">CC — 02</span>
+          </figure>
+          <figure class="vcard frame wide">
+            <video src="videos/content/am2-wide.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+            <div class="vcard-empty"><span class="play"></span></div>
+            <span class="vf" aria-hidden="true"></span>
+            <span class="rec" aria-hidden="true">REC</span>
+            <span class="tc" aria-hidden="true">00:00:00</span>
+            <span class="fnum" aria-hidden="true">CC — 03</span>
+          </figure>
+          <figure class="vcard frame tall">
+            <video src="videos/content/amina2.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+            <div class="vcard-empty"><span class="play"></span></div>
+            <span class="vf" aria-hidden="true"></span>
+            <span class="rec" aria-hidden="true">REC</span>
+            <span class="tc" aria-hidden="true">00:00:00</span>
+            <span class="fnum" aria-hidden="true">CC — 04</span>
+          </figure>
+          <figure class="vcard frame wide">
+            <video src="videos/content/am3-wide.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+            <div class="vcard-empty"><span class="play"></span></div>
+            <span class="vf" aria-hidden="true"></span>
+            <span class="rec" aria-hidden="true">REC</span>
+            <span class="tc" aria-hidden="true">00:00:00</span>
+            <span class="fnum" aria-hidden="true">CC — 05</span>
+          </figure>
+          <figure class="vcard frame tall">
+            <video src="videos/content/amina3.mp4#t=5" muted playsinline preload="none" onerror="this.remove()"></video>
+            <div class="vcard-empty"><span class="play"></span></div>
+            <span class="vf" aria-hidden="true"></span>
+            <span class="rec" aria-hidden="true">REC</span>
+            <span class="tc" aria-hidden="true">00:00:00</span>
+            <span class="fnum" aria-hidden="true">CC — 06</span>
+          </figure>
+          </div>
+        </div>
+
+        <div class="reel-controls">
+          <button class="reel-btn" id="reelPrev" aria-label="Previous video">&#8592;</button>
+          <div class="reel-progress" aria-hidden="true"><i id="reelBar"></i></div>
+          <button class="reel-btn" id="reelNext" aria-label="Next video">&#8594;</button>
+        </div>
+        <p class="reel-hint">Drag or swipe sideways</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <p class="contact-kicker reveal">Got a project?</p>
+      <h2 class="contact-big reveal">LET'S <span>CREATE</span></h2>
+      <a href="mailto:aminsharifdm@gmail.com" class="cta reveal">aminsharifdm@gmail.com</a>
+      <ul class="socials reveal">
+        <li><a href="https://www.instagram.com/btsofkizila/" target="_blank" rel="noopener">Instagram · @btsofkizila</a></li>
+        <li><a href="https://www.instagram.com/kizila_ecom/" target="_blank" rel="noopener">Instagram · @kizila_ecom</a></li>
+        <li><a href="https://www.linkedin.com/in/amin-sharif-003709416/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://wa.me/919746486971" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Amin Sharif</p>
+    <p>Video Editor &amp; Visual Storyteller</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
