@@ -169,13 +169,6 @@ ul { list-style: none; }
 .play::after { content: ""; margin-left: 4px; border-style: solid; border-width: 9px 0 9px 15px; border-color: transparent transparent transparent var(--green); transition: border-color .4s; }
 .vcard:hover .play { transform: scale(1.12); background: var(--green); }
 .vcard:hover .play::after { border-left-color: var(--black); }
-.vcard figcaption {
-  position: absolute; inset: auto 0 0 0; z-index: 2; padding: 2.5rem 1rem 1rem; text-align: left;
-  font-size: .9rem; font-weight: 500; color: #fff;
-  background: linear-gradient(transparent, rgba(0, 0, 0, .75));
-  transform: translateY(100%); transition: transform .5s var(--ease-out);
-}
-.vcard:hover figcaption { transform: none; }
 .vcard .sound {
   position: absolute; z-index: 5; right: 10px; top: 10px; width: 40px; height: 40px; border-radius: 50%;
   display: grid; place-items: center; font-size: 1rem; line-height: 1; cursor: pointer;
@@ -295,7 +288,7 @@ ul { list-style: none; }
     linear-gradient(var(--c), var(--c)) bottom right / 20px 1.5px no-repeat,
     linear-gradient(var(--c), var(--c)) bottom right / 1.5px 20px no-repeat;
 }
-.frame .rec, .frame .tc, .frame .fnum {
+.frame .rec, .frame .tc {
   position: absolute; z-index: 2; pointer-events: none;
   font: 500 .68rem/1 var(--sans); letter-spacing: .14em; color: var(--green);
   text-shadow: 0 1px 6px rgba(0, 0, 0, .8);
@@ -304,7 +297,6 @@ ul { list-style: none; }
 .frame .rec::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--green); animation: blink 1.2s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 .frame .tc { top: 22px; right: 24px; font-variant-numeric: tabular-nums; }
-.frame .fnum { bottom: 22px; right: 24px; opacity: .75; }
 .frame .sound { top: auto; bottom: 16px; left: 16px; right: auto; }
 .frame.tall .tc { font-size: .6rem; letter-spacing: .08em; }
 
